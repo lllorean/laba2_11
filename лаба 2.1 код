@@ -1,0 +1,6 @@
+num1 = 10
+num2 = 5
+
+result = num1 + num2
+
+print(f"Сумма чисел {num1} и {num2} равна: {result}")
